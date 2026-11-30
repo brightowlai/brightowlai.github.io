@@ -1,4 +1,4 @@
-/* Qabyla — поведение сайта: меню, сцена «переписка + журнал записи», калькулятор, формы. */
+/* Bright Owl — поведение сайта: меню, сцена «переписка + журнал записи», калькулятор, формы. */
 const CONTACT = { wa: "77472373165", tg: "dekoo_n" };
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -229,7 +229,7 @@ $$("form.lead-form").forEach(f => f.addEventListener("submit", e => {
   e.preventDefault();
   if (!check(f, ["name"])) return;
   const v = n => (f[n]?.value || "").trim();
-  const lines = ["Здравствуйте! Хочу попробовать Qabyla 14 дней бесплатно.", `Имя: ${v("name")}`, `Бизнес: ${v("biz")}`,
+  const lines = ["Здравствуйте! Хочу попробовать Bright Owl 14 дней бесплатно.", `Имя: ${v("name")}`, `Бизнес: ${v("biz")}`,
                  `Город: ${v("city") || "—"}`, `Тариф: ${v("plan")}`];
   if (v("note")) lines.push(`Комментарий: ${v("note")}`);
   openWA(lines);
